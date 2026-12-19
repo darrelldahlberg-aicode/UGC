@@ -16,7 +16,7 @@ Start with [creator operations](README.md) and the [campaign runbook](docs/first
 
 ### Routing, variants and paid media
 
-[agent-otto-orchestrator](https://github.com/darrelldahlberg-aicode/agent-otto-orchestrator) · [Content-Scaling](https://github.com/darrelldahlberg-aicode/Content-Scaling) · [agent-aaron-paid-media](https://github.com/darrelldahlberg-aicode/agent-aaron-paid-media) · [tiktok-agency-os](https://github.com/darrelldahlberg-aicode/tiktok-agency-os) · [social-sales-floor-](https://github.com/darrelldahlberg-aicode/social-sales-floor-)
+[Content-Scaling](https://github.com/darrelldahlberg-aicode/Content-Scaling) · [agent-aaron-paid-media](https://github.com/darrelldahlberg-aicode/agent-aaron-paid-media) · [tiktok-agency-os](https://github.com/darrelldahlberg-aicode/tiktok-agency-os) · [social-sales-floor-](https://github.com/darrelldahlberg-aicode/social-sales-floor-)
 
 ### Research candidates
 

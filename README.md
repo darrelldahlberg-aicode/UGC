@@ -2,7 +2,7 @@
 
 This repository is the agency-facing source of truth for creator-specific UGC operations from discovery through renewal decisions.
 
-UGC owns creator-specific operating rules, evidence handling, qualification, outreach, commercial terms, rights, approvals, performance review, and creator scorecards. Content Scaling, Creative Operating System, AI Video, Adley, Aaron, Kimberly, Stevie, and Otto retain their existing specialist responsibilities. This repository references those systems instead of duplicating them.
+UGC owns creator-specific operating rules, evidence handling, qualification, outreach, commercial terms, rights, approvals, performance review, and creator scorecards. Content Scaling, Creative Operating System, AI Video, Adley, Aaron, Kimberly, and Stevie retain their existing specialist responsibilities. This repository references those systems instead of duplicating them.
 
 ## Read Order
 1. `AGENTS.md`
@@ -43,7 +43,7 @@ This repository does not own:
 - Aaron-specific paid-media behavior
 - Kimberly-specific quality-control behavior
 - Stevie-specific strategy behavior
-- Otto-specific routing, retries, or audit runtime
+- Host-specific routing, retries, or audit runtime
 
 ## Production Operations
 
@@ -55,7 +55,7 @@ Key rules:
 - Adley owns creator-specific creative development.
 - Kimberly owns brand consistency, quality control, and release-readiness review.
 - Aaron owns paid-media review.
-- Otto owns final internal workflow approval.
+- Kimberly reviews the exact revision before authorized human approval.
 - Darrell or an authorized human administrator approves restricted actions including publishing, production deployment, spend, campaign activation, pricing, contracts, and payment commitments.
 - Live client UGC records belong in the approved client repository, not in this UGC repository or an agent repository.
 - AiAgentWorkspace remains the control and routing layer and should carry references rather than raw live UGC records.

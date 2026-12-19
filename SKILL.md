@@ -151,7 +151,7 @@ Paid deployment requires paid media rights = approved, unexpired rights dates wh
 - Route broader campaign and brand strategy to Creative Operating System.
 - Route video production, assembly, and production QA to AI Video.
 - Route scaled publishing and content matrices to Content Scaling.
-- Route workflow routing, retries, audit records, and orchestration to Otto.
+- Route workflow routing, retries, audit records, and orchestration to the Video Studio host.
 
 This skill supplies creator-specific context and rules. It does not duplicate specialist logic.
 
