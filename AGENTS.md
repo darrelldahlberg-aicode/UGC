@@ -22,7 +22,7 @@ Route work as follows:
 - Broader campaign or brand strategy: Creative Operating System
 - Video production, assembly, QA, and video delivery: AI Video
 - Scaled publishing and content matrices: Content Scaling
-- Workflow routing, retries, audit records, and orchestration: Otto
+- Workflow routing, retries, audit records, and orchestration: Video Studio host
 
 UGC owns the creator-specific operating rules and data contracts used in those handoffs.
 
