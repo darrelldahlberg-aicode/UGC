@@ -2,19 +2,13 @@
 
 Social Sales Floor already describes [AI Video Studio](https://github.com/darrelldahlberg-aicode/social-sales-floor-/blob/main/docs/ai-video-studio.md). Keep one Video Studio entry in the existing Content Creation Engine. UGC supplies creator rules and shot requirements. General commercials, clips and explainers should reuse AI Video without requiring a creator campaign.
 
-## Coordinated preview branches
+## Single preview runtime
 
-Check out the following repositories side by side using branch studio/ugc-preview-v1 before merge. Use Python 3.12, FFmpeg with drawtext and libx264, and ffprobe.
+Use [video_studio.py](https://github.com/darrelldahlberg-aicode/Content-Scaling/blob/main/video_studio.py) alone with Python 3.12, FFmpeg with drawtext and libx264, and ffprobe. Maintain the eight preview formats in this runtime. Previous separate Python helpers are historical references.
 
-- [UGC #2](https://github.com/darrelldahlberg-aicode/UGC/pull/2) supplies ugc_formats.py
-- [Ai-Video #28](https://github.com/darrelldahlberg-aicode/Ai-Video/pull/28) supplies video_preview.py
-- [agent-adley-content #41](https://github.com/darrelldahlberg-aicode/agent-adley-content/pull/41) supplies adley_ugc.py
-- [agent-otto-orchestrator #25](https://github.com/darrelldahlberg-aicode/agent-otto-orchestrator/pull/25) supplies otto_ugc.py
-- [social-sales-floor- #18](https://github.com/darrelldahlberg-aicode/social-sales-floor-/pull/18) supplies sales_video.py
-- [ugc-video-agent- #3](https://github.com/darrelldahlberg-aicode/ugc-video-agent-/pull/3) supplies ugc_review.py
-- [Content-Scaling #52](https://github.com/darrelldahlberg-aicode/Content-Scaling/pull/52) supplies video_studio.py
+Slack request example: `video ugc Will this sectional fit?`
 
-From the parent folder run
+The host must verify Slack signatures, user access, client mapping and duplicate events before calling slack_preview. Adley supplies the subject and approved brief. Video Studio builds review cuts directly. Kimberly checks the revision and the authorized human decides on release. Keep the result in the original thread. Live Slack delivery requires host integration.
 
     python Content-Scaling/video_studio.py --test
     python Content-Scaling/video_studio.py "Will this sectional fit?"
@@ -22,7 +16,7 @@ From the parent folder run
 
 The second command lists missing shots. The third renders available formats. The prompt is a shared subject line. It does not generate footage or spoken dialogue. Each shot uses up to four seconds. Inspect captions, cropping and buyer audio before any final edit. Silent previews are for shot order only.
 
-Use a trusted local operator pack outside Git. Store one real MP4 per shot key from [the registry](ugc_formats.py), such as feature.mp4. Use approved real product imagery. For a testimonial require genuine buyer footage plus release evidence. Example approved.json shape for a fictional demo:
+Use a trusted local operator pack outside Git. Store one real MP4 per shot key from the runtime FORMATS registry, such as feature.mp4. Use approved real product imagery. For a testimonial require genuine buyer footage plus release evidence. Example approved.json shape for a fictional demo:
 
 ```json
 {
